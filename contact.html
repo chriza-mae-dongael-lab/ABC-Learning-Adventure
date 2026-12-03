@@ -1,0 +1,89 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Contact Us | MY ABC's</title>
+
+    <link rel="stylesheet" href="css/contact.css">
+    <link rel="icon" type="image/png" href="assets/logo.png">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <h1>MY ABC's</h1>
+    </header>
+
+    <!-- NAVIGATION -->
+    <nav class="front">
+        <a href="frontpage.html">Home</a>
+        <a href="categories.html">Categories</a>
+        <a href="contact.html" class="active">Contact Us</a>
+        <a href="feedback.html">Feedback</a>
+    </nav>
+
+    <!-- MAIN CONTENT -->
+    <main class="contact-page">
+
+        <section class="contact-panel">
+
+            <h2>Contact Us</h2>
+            <p class="intro">
+                Have a question or suggestion? Send us a message!
+            </p>
+
+            <!-- CONTACT FORM -->
+            <form class="contact-form">
+
+                <!-- FIRST AND LAST NAME -->
+                <section class="name-fields">
+
+                    <section class="form-group">
+                        <label for="first-name">First Name</label>
+                        <input type="text" id="first-name"
+                                name="first-name" placeholder="Juan" required>
+                    </section>
+
+                    <section class="form-group">
+                        <label for="last-name">Last Name</label>
+                        <input type="text" id="last-name"
+                               name="last-name" placeholder="Dela Cruz" required>
+                    </section>
+
+                </section>
+
+                <!-- EMAIL -->
+                <section class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email"
+                           name="email" placeholder="juandelacruz@gmail.com" required>
+                </section>
+
+                <!-- MESSAGE -->
+                <section class="form-group">
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message"
+                              rows="4" placeholder="Write your message here...." required></textarea>
+                </section>
+
+                <!-- SUBMIT BUTTON -->
+                <button type="submit">Submit</button>
+
+            </form>
+
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>• Learn your way to success •</p>
+    </footer>
+
+</body>
+</html>
